@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Virasat – Namma Guide</string>
+    <string name="title_activity_main">Virasat – Namma Guide</string>
+    <string name="package_name">com.virasat.namaguide</string>
+    <string name="custom_url_scheme">com.virasat.namaguide</string>
+</resources>
